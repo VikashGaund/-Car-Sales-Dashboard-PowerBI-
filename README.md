@@ -29,24 +29,23 @@ This project showcases an interactive Car Sales Dashboard developed using Micros
 
 ## 🖼️ Dashboard Preview
 ![Car Sales Dashboard](Dashboard..!!.png)
-
-## 📁 Project Files
-- `` – Power BI dashboard file.
-- `` – Dashboard preview.
-- `Car-Sales-Data.xlsx` – Dataset (if included).
-
 ## 💡 Key Learnings
 - Practical experience with Power BI.
 - Creating interactive dashboards.
 - Analyzing sales data.
 - Converting raw data into meaningful business insights.
-
 ## 👨‍💻 Author
 **Vikash Gaund**
 
 BCA Final Year Student | Aspiring Data Analyst
 
 Skills: Power BI | SQL | Excel | Python | Data Analytics
+
+🔗 **Connect With Me**
+
+LinkedIn: Visit My LinkedIn Profile -https://www.linkedin.com/in/vikashgaund/
+
+GitHub: Visit My GitHub Profile -https://github.com/VikashGaund
 
 ---
 ⭐ If you find this project useful, feel free to explore it!
